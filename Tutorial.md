@@ -32,16 +32,29 @@ The blue plus button at the top allows you to [create events](#creating-events).
 ![Event view page](https://i.imgur.com/NSsbkrg.png)
 
 ### 1: Event Breadcrumb
+The "breadcrumb" helps you know where you are in navigation. It will display a link to the group that the current event was made under. On other pages this breadcrumb might show different content.
 
 ### 2: Event Information
+Shows the information about the event: Title, start and end time, location and description. Clicking the location of the event will open a panel with the location shown in google maps.
 
-### 3: Event Breadcrumb
+### 3: Event Action Buttons
+Organizers will see the four buttons shown in the image. From left to right these buttons are edit, send email notification, open console and delete. The edit button will open a new page which looks similar to the [create event](#creating-events) page but has the information of the current event already filled in. Here you can make changes to all of the parts of the event. Title, description, location etc. Next is the green Send email notification button. This button also opens a new page where you can select volunteers and organizers to send an email to. When you hit send, a premade email is sent by the website to the selected recipients with all the necessary information about the event. This is similar to the Send email notification function for slots. Next, the blue console button. This also opens a new page which is describe more [here](#event-console). Finally the red delete button. Clicking it will open a confirmation dialog box. Once an event is deleted it is gone. It is not archived on the website or disabled. It is removed completely.
 
-### 4: Event Action Buttons
+Volunteers will not see these buttons. Their page is similar otherwise. The only differences are the places where buttons have been removed since they lead to content only organizers can see.
+
+### 4: Slot Table
+This table lists all the slots that have been added by organizers. It gives a link to the slot and some basic information about it.
+
+Organizers can also see a list of all the people currently volunteered on each slot. In addition they have a blue plus button to the right of the table title that adds new slots and a red delete button next to each slot on the table. These delete buttons also have a confirmation dialog.
 
 ### 5: Generate Spreadsheet for Event
+Collecting data from an event has never been easier. This button converts all the data about the event into a spreadsheet file. The file format is .csv which can be imported by almost all spreadsheet applications including Excel and Google Sheets.
+
+This is an organizer only tool so volunteers will not see this button or have access to the link it goes to.
 
 ## Creating Events
+
+## Event Console
 
 # Feed
 The feed page shows all public recent actions as well as all of your actions, public or not. It is a good tool for accountability and as a history so you can return to something you were working on previously. Off to the right is a blue filter button which allows filtration based on which organization the action is associated with. Organizers can see the entire feed for their organization as can owners.
@@ -55,16 +68,30 @@ The blue plus button at the top allows you to [create slots](#creating-slots). Y
 ![Slot view page](https://i.imgur.com/q52ZcZw.png)
 
 ### 1: Slot Breadcrumb
+The "breadcrumb" helps you know where you are in navigation. It will display links to the group and event that the current slot was made under. On other pages this breadcrumb might show different content.
 
 ### 2: Slot information
+Shows the information about the slot: Title, start and end time, location (**bolded**) and description, which is below the [progress bar](#progress-bar).
 
 ### 3: Progress bar
+The progress bar shows how full a slot is. In the picture only 2 waiters are needed so the bar shows 100% full.
 
 ### 4: Slot Action buttons
+Organizers will see the four buttons shown in the image. From left to right these buttons are volunteer/unvolunteer, send email notification, edit and delete. The volunteer button toggles between volunteering and unvolunteering. It functions the same for organizers and volunteers. Next is the green send email notification button. This button also opens a new page where you can select volunteers and organizers to send an email to. When you hit send, a premade email is sent by the website to the selected recipients with all the necessary information about the event. This is similar to the send email notification function for events. To the right is the blue edit button. The edit button will open a new page which looks similar to the [create slot](#creating-slots) page but has the information of the current slot already filled in. Here you can make changes to all of the parts of the slot. Title, description, location etc. Finally the red delete button. Clicking it will open a confirmation dialog box. Once a slot is deleted it is gone. It is not archived on the website or disabled. It is removed completely.
+
+Volunteers will not see these buttons. They will only see a single button that either says "Volunteer" or "Unvolunteer" depending on whether they have signed up yet or not.
 
 ### 5: Signup table
+Organizers can see all the information, including any information marked as private. The blue plus button to the right of the table title adds a new opening for volunteers to fill. A second blue plus button is displayed in the header labeled "User". We call this system [voluntold](https://en.wiktionary.org/wiki/voluntold). This button manually adds a user to the list of volunteers and send them an email. This means they will not have to signup themselves. In the email they can choose to either accept or reject the assignment. If they reject it they will be removed from the list. If they accept they will be treated like any other volunteer by Sapphire. The next two columns, sign in and sign out, contain buttons that will record the current date and time and store it when clicked. The elapsed time between these two timestamps is shown in the column labeled "Time" to their right. Next, any [custom columns](#custom-columns) will be shown. Finally a delete button which can be used to remove volunteers from the slot. It has no confirmation dialog
+
+This section looks very different for volunteers. It will only display their information. Name, sign in time, sign out time and elapsed time.
+
+![Slot volunteer table](https://i.imgur.com/VbXKfk2.png)
 
 ### 6: Generate Spreadsheet for Slot
+Collecting data from a slot has never been easier. This button converts all the data about the slot into a spreadsheet file. The file format is .csv which can be imported by almost all spreadsheet applications including Excel and Google Sheets.
+
+This is an organizer only tool so volunteers will not see this button or have access to the link it goes to.
 
 ## Single Slots
 
